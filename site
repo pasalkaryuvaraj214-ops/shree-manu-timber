@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Manu Timber Depot | Premium Wood & Custom Doors</title>
+    <!-- Tailwind CSS for Premium Design Layouts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        wood: {
+                            light: '#F5EBE6',
+                            oak: '#D4A373',
+                            walnut: '#2E1A0C',
+                            dark: '#1C1007'
+                        },
+                        charcoal: '#222222'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#FAF9F6] text-charcoal antialiased font-sans">
+
+    <!-- NAVIGATION HEADER -->
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3 group">
+                <img src="1000430765.jpg" alt="Shree Manu Timber Depot Logo" class="h-14 w-14 object-cover rounded-full border border-wood-oak/30 shadow-sm">
+                <div>
+                    <span class="block font-serif text-xl font-bold tracking-tight text-wood-walnut group-hover:text-wood-oak transition-colors">Shree Manu</span>
+                    <span class="block text-xs uppercase tracking-widest text-gray-400 font-semibold">Timber Depot</span>
+                </div>
+            </a>
+            <nav class="hidden md:flex items-center gap-8 font-medium text-sm tracking-wide text-charcoal/80">
+                <a href="#" class="hover:text-wood-oak transition-colors">Home</a>
+                <a href="#catalog" class="hover:text-wood-oak transition-colors">Products</a>
+                <a href="#delivery" class="hover:text-wood-oak transition-colors">Delivery</a>
+                <a href="#location" class="hover:text-wood-oak transition-colors">Contact</a>
+            </nav>
+            <button onclick="openCustomizer('Custom Designed Door')" class="bg-wood-walnut hover:bg-wood-dark text-white font-semibold text-xs uppercase tracking-wider px-5 py-3 rounded-xl transition-all shadow-md flex items-center gap-2">
+                <i class="fa-solid fa-compass-drafting text-wood-oak"></i> Customizer Tool
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO PANEL -->
+    <section class="relative bg-wood-dark text-white py-24 lg:py-32 overflow-hidden">
+        <div class="absolute inset-0 opacity-5 bg-[radial-gradient(#D4A373_1px,transparent_1px)] [background-size:20px_20px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center relative z-10">
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-wood-oak text-xs font-semibold uppercase tracking-wider">
+                    <i class="fa-solid fa-star"></i> Premier Hubballi Timber Merchant
+                </span>
+                <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
+                    Crafting Premium Wooden Doors & Frames Since Generation
+                </h1>
+                <p class="text-gray-300 max-w-xl mx-auto lg:mx-0 text-base sm:text-lg font-light leading-relaxed">
+                    From premium grade genuine Teak Wood to precision-engineered windows, chowkats, and custom frames. Providing both wholesale distribution and custom retail installations.
+                </p>
+                <div class="pt-4 flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+                    <button onclick="openCustomizer('Custom Designed Door')" class="bg-wood-oak hover:bg-amber-600 text-wood-walnut font-bold px-8 py-4 rounded-xl transition-all shadow-lg flex items-center justify-center gap-3">
+                        <span>Design Your Own Door</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                    <a href="#catalog" class="border border-white/20 hover:border-white/60 px-8 py-4 rounded-xl transition-all flex items-center justify-center">
+                        Browse Catalog
+                    </a>
+                </div>
+            </div>
+            <div class="lg:col-span-5 hidden lg:block">
+                <img src="1000430765.jpg" alt="Shree Manu Premium Emblem" class="w-full max-w-sm mx-auto rounded-3xl shadow-2xl border-4 border-white/10 transform hover:scale-102 transition-transform duration-500">
+            </div>
+        </div>
+    </section>
+
+    <!-- DELIVERY INFORMATION BANNER -->
+    <section id="delivery" class="bg-wood-light border-y border-wood-oak/30 py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-center gap-4 text-center sm:text-left">
+            <div class="bg-wood-walnut text-wood-oak w-12 h-12 rounded-full flex items-center justify-center text-lg shadow-sm">
+                <i class="fa-solid fa-truck-fast"></i>
+            </div>
+            <div>
+                <p class="text-wood-walnut font-bold text-base sm:text-lg">
+                    We deliver across Karnataka and surrounding areas!
+                </p>
+                <p class="text-xs text-gray-600">
+                    *Delivery charges apply based on transport distance and overall order volume.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT CATALOG SHOWCASE GRID -->
+    <section id="catalog" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+            <span class="text-xs font-bold text-wood-oak uppercase tracking-widest block">Wholesale & Retail Offerings</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-wood-walnut">Our Core Structural Products</h2>
+            <div class="w-12 h-1 bg-wood-oak mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- PRODUCT 1 CARD -->
+            <!-- EDIT HERE: To change image, title, price or description, simply edit the fields inside this block -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-gray-100 flex flex-col">
+                <div class="h-64 bg-gray-100 overflow-hidden relative">
+                    <!-- Change the image web URL below with your link or file name -->
+                    <img src="https://images.unsplash.com/photo-1534349762230-e0cadf78f5db?auto=format&fit=crop&w=600&q=80" alt="Premium Wooden Doors" class="w-full h-full object-cover">
+                    <span class="absolute top-4 left-4 bg-wood-walnut text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md">Customizable</span>
+                </div>
+                <div class="p-6 flex flex-col flex-grow space-y-3">
+                    <h3 class="font-serif text-xl font-bold text-wood-walnut">Premium Wooden Doors</h3>
+                    
+                    <!-- EDIT PRICE HERE -->
+                    <div class="text-xl font-bold text-amber-700">₹14,500 <span class="text-xs font-normal text-gray-500">/ starting price</span></div>
+                    
+                    <p class="text-gray-600 text-sm flex-grow">Solid timber and seasoned teak doors crafted with high-density architectural structural accuracy and premium finish coats.</p>
+                    <button onclick="openCustomizer('Premium Wooden Doors')" class="w-full bg-gray-50 hover:bg-wood-walnut hover:text-white text-wood-walnut border border-gray-200 font-semibold text-sm py-3 rounded-xl transition-all">
+                        Inquire for Price
+                    </button>
+                </div>
+            </div>
+
+            <!-- PRODUCT 2 CARD -->
+            <!-- EDIT HERE -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-gray-100 flex flex-col">
+                <div class="h-64 bg-gray-100 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80" alt="Heavy Duty Chowkats" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 flex flex-col flex-grow space-y-3">
+                    <h3 class="font-serif text-xl font-bold text-wood-walnut">Heavy Duty Chowkats (Frames)</h3>
+                    
+                    <!-- EDIT PRICE HERE -->
+                    <div class="text-xl font-bold text-amber-700">₹6,800 <span class="text-xs font-normal text-gray-500">/ running feet</span></div>
+                    
+                    <p class="text-gray-600 text-sm flex-grow">Robust structural timber door and window frames designed to withstand massive foundational environmental conditions.</p>
+                    <button onclick="openCustomizer('Heavy Duty Chowkats Frame')" class="w-full bg-gray-50 hover:bg-wood-walnut hover:text-white text-wood-walnut border border-gray-200 font-semibold text-sm py-3 rounded-xl transition-all">
+                        Inquire for Price
+                    </button>
+                </div>
+            </div>
+
+            <!-- PRODUCT 3 CARD -->
+            <!-- EDIT HERE -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-gray-100 flex flex-col">
+                <div class="h-64 bg-gray-100 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1541123437800-1bb1317badc2?auto=format&fit=crop&w=600&q=80" alt="Premium Teak Wood" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 flex flex-col flex-grow space-y-3">
+                    <h3 class="font-serif text-xl font-bold text-wood-walnut">Premium Grade Teak Wood</h3>
+                    
+                    <!-- EDIT PRICE HERE -->
+                    <div class="text-xl font-bold text-amber-700">Wholesale Quote <span class="text-xs font-normal text-gray-500">/ volume pricing</span></div>
+                    
+                    <p class="text-gray-600 text-sm flex-grow">High-durability raw cut logs or meticulously polished planks perfect for premium architectural interior projects.</p>
+                    <button onclick="openCustomizer('Premium Grade Teak Wood')" class="w-full bg-gray-50 hover:bg-wood-walnut hover:text-white text-wood-walnut border border-gray-200 font-semibold text-sm py-3 rounded-xl transition-all">
+                        Inquire for Price
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- GOOGLE MAPS ROUTING HUB -->
+    <section id="location" class="py-16 bg-gray-50 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-5 space-y-6">
+                <span class="text-xs font-bold text-wood-oak uppercase tracking-widest block">Visit Our Showroom</span>
+                <h2 class="font-serif text-3xl font-bold text-wood-walnut">Location & Operations</h2>
+                <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                    Come visit our primary processing depot in Hubballi to inspect our seasoned timber lots, raw logs, or cross-examine material strength parameters in person.
+                </p>
+                <div class="space-y-4 text-sm text-gray-700">
+                    <div class="flex items-start gap-3">
+                        <i class="fa-solid fa-location-dot text-wood-oak mt-1 text-lg"></i>
+                        <p><strong>Shree Manu Timber Depot</strong><br>Hubballi, Karnataka, India</p>
+                    </div>
+                </div>
+                <div class="pt-2">
+                    <a href="https://share.google/eaZgj32L7Mn95y8qY" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white border border-gray-300 hover:border-wood-oak text-charcoal font-semibold text-sm px-5 py-3 rounded-xl transition-all shadow-sm">
+                        <i class="fa-solid fa-map-location-dot text-red-500"></i> Open in Google Maps
+                    </a>
+                </div>
+            </div>
+            
+            <div class="lg:col-span-7 w-full h-80 rounded-2xl overflow-hidden shadow-inner border relative bg-wood-walnut flex flex-col items-center justify-center text-center p-6 text-white">
+                <i class="fa-solid fa-map-pin text-wood-oak text-4xl mb-3 animate-bounce"></i>
+                <h3 class="font-serif text-xl font-bold mb-1">Interactive Navigation Route</h3>
+                <p class="text-sm text-gray-300 max-w-xs mb-6">Click below to open our exact timber yard coordinates directly inside Google Maps.</p>
+                <a href="https://share.google/eaZgj32L7Mn95y8qY" target="_blank" rel="noopener noreferrer" class="bg-wood-oak hover:bg-amber-600 text-wood-walnut font-bold text-sm px-6 py-3 rounded-lg transition-all shadow-md">
+                    Launch Navigation Map
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- DYNAMIC INTERACTIVE CUSTOMIZER MODAL WIDGET -->
+    <div id="customizerModal" class="fixed inset-0 z-50 invisible opacity-0 transition-all duration-300 flex items-center justify-center p-4 bg-wood-dark/60 backdrop-blur-sm overflow-y-auto">
+        <div class="bg-white w-full max-w-2xl rounded-3xl shadow-2xl overflow-hidden transform scale-95 transition-all duration-300 relative flex flex-col max-h-[90vh]" id="modalCard">
+            
+            <!-- Modal Header -->
+            <div class="p-6 border-b bg-wood-light/30 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="p-2.5 rounded-xl bg-wood-walnut text-wood-oak text-sm">
+                        <i class="fa-solid fa-compass-drafting"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-serif text-lg font-bold text-wood-walnut" id="modalTitle">Custom Quote Engine</h3>
+                        <p class="text-xs text-gray-500">Configure dimensional parameters for calculations</p>
+                    </div>
+                </div>
+                <button onclick="closeModal()" class="text-gray-400 hover:text-charcoal p-2 rounded-lg hover:bg-gray-100 transition-colors">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <!-- Modal Form Body -->
+            <form onsubmit="handleQuoteSubmit(event)" class="overflow-y-auto p-6 space-y-6 flex-grow">
+                <input type="hidden" id="productContext">
+
+                <!-- DIMENSIONS MATRIX -->
+                <div class="space-y-3">
+                    <label class="block text-xs font-bold uppercase tracking-wider text-wood-oak"><i class="fa-solid fa-ruler-combined"></i> 1. Structural Metric Inputs</label>
+                    <div class="grid sm:grid-cols-3 gap-4">
+                        <div class="space-y-1 bg-gray-50 p-3 rounded-xl border">
+                            <label class="block text-xs font-semibold text-gray-600">Height (Feet)</label>
+                            <div class="flex items-center gap-2">
+                                <input type="range" id="hSlider" min="3" max="12" step="0.5" value="7" oninput="syncDimension('h')" class="w-full accent-wood-walnut">
+                                <span id="hLabel" class="text-xs font-bold text-wood-walnut bg-white px-1.5 py-0.5 rounded border whitespace-nowrap">7 ft</span>
+                            </div>
+                        </div>
+                        <div class="space-y-1 bg-gray-50 p-3 rounded-xl border">
+                            <label class="block text-xs font-semibold text-gray-600">Width (Feet)</label>
+                            <div class="flex items-center gap-2">
+                                <input type="range" id="wSlider" min="1.5" max="8" step="0.25" value="3.5" oninput="syncDimension('w')" class="w-full accent-wood-walnut">
+                                <span id="wLabel" class="text-xs font-bold text-wood-walnut bg-white px-1.5 py-0.5 rounded border whitespace-nowrap">3.5 ft</span>
+                            </div>
+                        </div>
+                        <div class="space-y-1 bg-gray-50 p-3 rounded-xl border">
+                            <label class="block text-xs font-semibold text-gray-600">Thickness</label>
+                            <select id="thickness" class="w-full bg-white border rounded-lg p-1 text-xs font-medium text-wood-walnut outline-none">
+                                <option value="1.5">1.50" (Standard)</option>
+                                <option value="1.75">1.75"</option>
+                                <option value="2.0">2.00" (Heavy Duty)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DESIGN TEXT INPUT & UPLOAD -->
+                <div class="space-y-3">
+                    <label class="block text-xs font-bold uppercase tracking-wider text-wood-oak"><i class="fa-solid fa-wand-magic-sparkles"></i> 2. Concept Design Requirements</label>
+                    <textarea id="designDesc" rows="3" required placeholder="Describe panel layout configurations, routing requirements, or raw wood preference profiles..." class="w-full border rounded-xl p-3 text-xs focus:outline-none focus:border-wood-oak"></textarea>
+                    
+                    <div class="border-2 border-dashed rounded-xl p-4 text-center bg-gray-50 relative hover:border-wood-oak transition-colors">
+                        <input type="file" id="fileInp" class="absolute inset-0 opacity-0 cursor-pointer" onchange="fileFeedback(event)">
+                        <p id="fileText" class="text-xs text-gray-500 font-medium"><i class="fa-solid fa-cloud-arrow-up text-base block mb-1 text-gray-400"></i>Upload design sketch or drawing inspiration</p>
+                    </div>
+                </div>
+
+                <!-- CONTACT CAPTURE -->
+                <div class="space-y-3">
+                    <label class="block text-xs font-bold uppercase tracking-wider text-wood-oak"><i class="fa-solid fa-id-card"></i> 3. Client Contact Details</label>
+                    <div class="grid sm:grid-cols-3 gap-3">
+                        <input type="text" id="cName" required placeholder="Full Name" class="border rounded-lg p-2 text-xs focus:outline-none">
+                        <input type="tel" id="cPhone" required placeholder="Phone Number" class="border rounded-lg p-2 text-xs focus:outline-none">
+                        <input type="email" id="cEmail" required placeholder="Email Address" class="border rounded-lg p-2 text-xs focus:outline-none">
+                    </div>
+                </div>
+
+                <butt
